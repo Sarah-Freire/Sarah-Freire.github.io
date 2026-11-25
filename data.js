@@ -25,6 +25,12 @@ window.PORTFOLIO = {
         en: { titulo: "Heart disease AI with a carbon footprint", texto: "Six-stage pipeline: exploratory analysis, three Gaussian Process implementations, Optuna tuning, 16 alternative models, SHAP and emissions tracking.", autoria: "Project lead, with Alice V. K. Ferreira" },
       },
       {
+        repo: "Sarah-Freire/NLP_perovskites", ano: "2024",
+        tags: ["NLP", "spaCy", "NLTK", "pandas"],
+        pt: { titulo: "NLP para mapear a síntese de perovskitas", texto: "Extração de compostos químicos de resumos de artigos de 2023 com spaCy e NLTK, seguida de análise estatística dos compostos mais usados na síntese de perovskitas.", autoria: "Equipe de 4 pessoas" },
+        en: { titulo: "NLP to map perovskite synthesis", texto: "Extracted chemical compounds from 2023 paper abstracts with spaCy and NLTK, then analyzed which compounds are most used in perovskite synthesis.", autoria: "Team of 4" },
+      },
+      {
         repo: "Sarah-Freire/Trabalho-RNAG", ano: "2023",
         tags: [["Algoritmos genéticos", "Genetic algorithms"], ["Otimização", "Optimization"], "pandas"],
         pt: { titulo: "Nutrella: dietas por algoritmo genético", texto: "Monta dietas com alimentos brasileiros, maximizando o valor nutricional dentro do limite calórico calculado pela equação de Harris-Benedict.", autoria: "Equipe de 4 pessoas" },
@@ -37,7 +43,7 @@ window.PORTFOLIO = {
         en: { titulo: "Diabetes in South America", texto: "Regression, PCA and clustering to study diabetes prevalence in Brazil, Chile and Argentina using World Bank and FAO data.", autoria: "Team of 4" },
       },
       {
-        repo: "Sarah-Freire/RNAG", ano: "2023",
+        repo: "Sarah-Freire/Redes-Neurais-e-Algoritmos-Geneticos", ano: "2023",
         tags: ["Python", ["Redes neurais", "Neural networks"], "DEAP"],
         pt: { titulo: "Redes neurais do zero", texto: "Rede neural com grafo computacional e retropropagação implementados à mão, e experimentos com algoritmos genéticos, como o problema do caixeiro viajante.", autoria: "Individual" },
         en: { titulo: "Neural networks from scratch", texto: "A neural network with a hand-built computational graph and backpropagation, plus genetic algorithm experiments such as the traveling salesman problem.", autoria: "Individual" },
