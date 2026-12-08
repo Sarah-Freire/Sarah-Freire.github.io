@@ -19,6 +19,12 @@ window.PORTFOLIO = {
     // Etiquetas podem ser um texto único ou ["português", "inglês"].
     projetos: [
       {
+        repo: "csbl-br/pefes", ano: "2026",
+        tags: ["LLM", ["Engenharia de prompts", "Prompt engineering"], ["Avaliação de LLMs", "LLM evaluation"], "SINAN", "SIVEP"],
+        pt: { titulo: "PEFES: LLMs restritos aos dados do SUS", texto: "Framework em JSON que transforma perguntas em linguagem natural em scripts de análise das bases SINAN e SIVEP, limitando o LLM ao dicionário de dados oficial. Publicado na Public Health (Elsevier).", autoria: "2ª autora · metodologia e validação" },
+        en: { titulo: "PEFES: LLMs grounded in Brazilian public health data", texto: "A JSON framework that turns natural language questions into analysis scripts for the SINAN and SIVEP databases, restricting the LLM to the official data dictionary. Published in Public Health (Elsevier).", autoria: "Second author · methodology and validation" },
+      },
+      {
         repo: "Sarah-Freire/GP-comparative-analysis", ano: "2024",
         tags: ["Python", "GPyTorch", "Pyro", "Optuna", "SHAP", "CodeCarbon"],
         pt: { titulo: "IA para cardiopatia com pegada de carbono", texto: "Pipeline em seis etapas: análise exploratória, três implementações de Processos Gaussianos, otimização com Optuna, 16 modelos alternativos, SHAP e medição de emissões.", autoria: "Líder do projeto, com Alice V. K. Ferreira" },
@@ -47,12 +53,6 @@ window.PORTFOLIO = {
         tags: ["Python", ["Redes neurais", "Neural networks"], "DEAP"],
         pt: { titulo: "Redes neurais do zero", texto: "Rede neural com grafo computacional e retropropagação implementados à mão, e experimentos com algoritmos genéticos, como o problema do caixeiro viajante.", autoria: "Individual" },
         en: { titulo: "Neural networks from scratch", texto: "A neural network with a hand-built computational graph and backpropagation, plus genetic algorithm experiments such as the traveling salesman problem.", autoria: "Individual" },
-      },
-      {
-        repo: "Sarah-Freire/CineticaQuimica", ano: "2023",
-        tags: [["Simulação", "Simulation"], "Python", "Matplotlib"],
-        pt: { titulo: "Simulações de cinética química", texto: "Simulações de colisão de partículas para estudar a ordem de reação, com curvas de concentração e ajustes de primeira e segunda ordem.", autoria: "Dupla" },
-        en: { titulo: "Chemical kinetics simulations", texto: "Particle collision simulations to study reaction order, with concentration curves and first- and second-order fits.", autoria: "Pair project" },
       },
     ],
     // Dados reais do TCC (execuções em CPU, medidas com CodeCarbon).
@@ -88,13 +88,16 @@ window.PORTFOLIO = {
 
   pt: {
     locale: "pt-BR",
-    descricao: "Sarah Freire: dados, inovação em saúde e estratégia.",
+    titulo: "Sarah Freire | Cientista de Dados · Machine Learning, IA Generativa e Dados de Saúde",
+    descricao: "Sarah Freire é cientista de dados em machine learning, IA generativa e avaliação de LLMs, com foco em dados de saúde. Mestranda em Ciência de Dados no Einstein / INOVA USP, coautora na Public Health (Elsevier). Python, estatística e modelos preditivos.",
+    cargo: "Cientista de Dados · Machine Learning · IA Generativa e Avaliação de LLMs · Dados de Saúde",
     trocar: ["EN", "View in English"],
     nav: [["#trago", "O que eu trago"], ["#casos", "Casos"], ["#projetos", "Projetos"], ["#sobre", "Sobre"], ["#contato", "Contato"]],
-    tese: "Transformo dados complexos em *decisões* claras.",
+    tese: "Construo e avalio *IA* que funciona com dados reais.",
     lede:
-      "Cientista de dados e mestranda no Einstein com a USP. Uno rigor técnico, visão de negócio e " +
-      "conhecimento do setor de saúde, com resultados reconhecidos pelo MIT e pela rede IESE.",
+      "Cientista de dados e mestranda em Ciência de Dados no Hospital Israelita Albert Einstein / INOVA USP. " +
+      "Desenvolvo modelos de machine learning com dados clínicos reais e aplicações com LLMs avaliadas com " +
+      "grupo controle, sem perder de vista o problema de negócio.",
     verCasos: "Ver casos",
     legendaFoto: "São Paulo, Brasil",
     credLabel: "Experiências com",
@@ -103,18 +106,31 @@ window.PORTFOLIO = {
       eyebrow: "O que eu trago",
       titulo: "Quatro competências que raramente aparecem juntas",
       itens: [
-        ["Rigor analítico", "Estatística, machine learning e modelagem preditiva aplicados a dados clínicos reais, do TCC ao mestrado no Einstein.", "Média 9,21 no bacharelado · Bolsista CAPES"],
-        ["Visão de negócio", "Análise de mercado, viabilidade financeira e go-to-market construídos sob prazo e apresentados a executivos.", "3 de 5 desafios corporativos vencidos (Microsoft, Accenture, Swee)"],
-        ["Conhecimento de saúde", "Entendo o contexto clínico, a privacidade dos dados e a jornada do paciente, o que acelera qualquer projeto no setor.", "2º lugar no MIT-Einstein Datathon · 3º no MIT Hacking Medicine"],
-        ["Liderança de equipes", "Coordeno pessoas de áreas e países diferentes até a entrega, com comunicação clara em português, inglês e francês.", "Grande Prêmio iGEM como líder de área · Mentora de 8 participantes"],
+        ["Machine learning com rigor", "Modelos preditivos, análise de sobrevivência e comparação controlada de modelos em Python, com validação, SHAP e custo computacional na conta.", "Ferramenta open-source de modelagem preditiva no ISARIC (Oxford)"],
+        ["IA generativa avaliada", "Aplicações com LLMs que respeitam regras e dados oficiais, testadas com grupo controle e reprodutibilidade, e não só com bons exemplos.", "Coautora de artigo na Public Health (Elsevier, 2026)"],
+        ["Dados de saúde", "Experiência com bases clínicas e epidemiológicas como MIMIC-IV, SINAN e SIVEP, entendendo contexto clínico e privacidade dos dados.", "2º lugar no MIT-Einstein Datathon · 3º em GenAI no MIT Hacking Medicine"],
+        ["Ponte com negócio", "Estruturo problemas ambíguos, chego a uma recomendação e a apresento a executivos, em português, inglês e francês.", "3 de 5 desafios corporativos vencidos (Accenture, Microsoft, Swee)"],
       ],
     },
 
     casos: {
       eyebrow: "Casos",
-      titulo: "Três problemas, três formas de gerar valor com dados",
+      titulo: "Três problemas, três formas de gerar valor com IA e dados",
       rotulos: { desafio: "Desafio", fiz: "O que fiz", resultado: "Resultado", porque: "O que isso mostra" },
       lista: [
+        {
+          titulo: "Como confiar em um LLM para analisar dados de saúde pública?",
+          meta: ["Artigo · Public Health (Elsevier)", "2026"],
+          premio: "Publicado",
+          desafio: "LLMs podem facilitar o acesso a bases do SUS, mas podem inventar campos e variar entre execuções. Sem regras e sem avaliação, a resposta não é confiável.",
+          fiz: "Como segunda autora, contribuí na metodologia e na validação do PEFES, um framework que transforma perguntas em linguagem natural em scripts de análise do SINAN e do SIVEP, restringindo o LLM ao dicionário de dados oficial. Avaliamos Claude e Gemini em 44 consultas, metade delas de controle.",
+          resultado: "O controle de escopo acertou 22 de 22 consultas, os valores foram idênticos em 14 de 22 e os 72 pares sessão e campo foram declarados.",
+          porque: "Sei aplicar IA generativa com guardrails e medir se ela funciona, em vez de confiar em exemplos isolados.",
+          visual: "numero",
+          numero: "22/22",
+          numeroTexto: "acertos no controle de escopo",
+          numeroItens: ["Claude e Gemini", "SINAN e SIVEP", "Código aberto em csbl-br/pefes"],
+        },
         {
           titulo: "Quanto custa um ponto de acurácia?",
           meta: ["TCC · Ilum Escola de Ciência", "2024"],
@@ -125,19 +141,6 @@ window.PORTFOLIO = {
           porque: "Sei avaliar custo e benefício com dados, em vez de escolher automaticamente a opção mais sofisticada.",
           link: "Ver código e análise",
           visual: "grafico",
-        },
-        {
-          titulo: "Dados de saúde que circulam sem expor pacientes",
-          meta: ["MIT-Einstein Datathon in Healthcare", "Set 2025"],
-          premio: "2º lugar",
-          desafio: "Dados de saúde pública são essenciais para pesquisa e gestão, mas compartilhá-los sem proteção coloca pacientes em risco.",
-          fiz: "Em equipe, desenvolvemos uma solução digital de segurança e anonimização desses dados, apresentada a avaliadores do MIT e do Hospital Israelita Albert Einstein.",
-          resultado: "2º lugar entre as equipes do datathon.",
-          porque: "Sei transformar um problema de privacidade em proposta de produto, uma habilidade central em inovação em saúde.",
-          visual: "numero",
-          numero: "2º",
-          numeroTexto: "lugar no MIT-Einstein Datathon",
-          numeroItens: ["Segurança e anonimização de dados", "Solução digital desenvolvida em equipe", "São Paulo · 2025"],
         },
         {
           titulo: "Recomendações para empresas reais, com prazo curto",
@@ -158,10 +161,10 @@ window.PORTFOLIO = {
     outros: {
       titulo: "Outros destaques",
       itens: [
-        ["3º lugar em IA generativa", "MIT Hacking Medicine, com solução para doença hepática (MASH)"],
-        ["Grande Prêmio iGEM Design League", "Como líder de Human Practices da equipe do CNPEM"],
-        ["Pesquisa em Barcelona", "Machine learning para detectar metais pesados na água, no ICN2"],
-        ["Rede com mais de 164 membros", "Criei o canal de oportunidades entre estudantes e ex-alunos da Ilum"],
+        ["Premiada em competições de saúde ligadas ao MIT", "2º lugar no MIT-Einstein Datathon (anonimização de dados, 2025) e 3º na trilha GenAI do MIT Hacking Medicine (2025)"],
+        ["Grande Prêmio iGEM Design League", "Como líder de Human Practices da equipe do CNPEM, 2023"],
+        ["Pesquisa em Barcelona", "Machine learning para detectar metais pesados na água, no ICN2, 2024"],
+        ["Rede com mais de 200 alunos", "Criei o canal de oportunidades entre estudantes e ex-alunos da Ilum"],
       ],
     },
 
@@ -175,19 +178,22 @@ window.PORTFOLIO = {
     sobre: {
       eyebrow: "Sobre",
       texto: [
-        "Comecei pela ciência: medalhas em olimpíadas de matemática e astronomia, o bacharelado em Ciência e " +
-          "Tecnologia na Ilum (CNPEM) e, hoje, o mestrado em Ciências da Saúde no Einstein, onde uso machine " +
-          "learning para apoiar decisões clínicas em obesidade.",
-        "No caminho, percebi que um bom modelo só gera impacto quando vira decisão. Por isso fui buscar " +
-          "competições de negócios na rede IESE, datathons com o MIT e o Einstein e um estágio em ciência de " +
-          "dados em um projeto internacional de pesquisa clínica.",
-        "Agora quero levar essa combinação para projetos estratégicos, especialmente em saúde.",
+        "Sou cientista de dados e trabalho com machine learning desde 2022, de redes neurais implementadas do " +
+          "zero a modelos preditivos com dados clínicos reais e aplicações com LLMs. Hoje faço mestrado em " +
+          "Ciência de Dados no Einstein / INOVA USP, com análise de sobrevivência e machine learning em dados de UTI.",
+        "Três marcas definem meu trabalho. Avalio IA generativa com regras e grupo controle, como no artigo " +
+          "publicado na Public Health. Escrevo código para times, como no ISARIC (Universidade de Oxford), onde " +
+          "co-desenvolvi uma ferramenta open-source em Python com code review e documentação. E conecto a análise " +
+          "ao negócio, como nos desafios corporativos que minha equipe venceu na rede IESE.",
+        "Agora quero levar essa combinação para uma empresa que aplica IA em escala, construindo soluções " +
+          "com rigor e impacto real, especialmente em saúde.",
       ],
       fatos: [
-        ["Hoje", "Mestrado em Ciências da Saúde, Einstein / INOVA USP · Bolsista CAPES"],
-        ["Estágio", "Ciência de dados em pesquisa clínica internacional, ISARIC (Oxford / PUC-Rio)"],
-        ["Formação", "Ciência e Tecnologia, Ilum / CNPEM"],
-        ["Idiomas", "Português, inglês (C1, TOEFL 105), francês"],
+        ["Hoje", "Mestrado em Ciências da Saúde (Ciência de Dados), Einstein / INOVA USP · Bolsista CAPES · conclusão em dez/2026"],
+        ["Experiência", "Estagiária em Ciência de Dados, ISARIC (Universidade de Oxford / PUC-Rio), 2025 a 2026"],
+        ["Formação", "Bacharelado em Ciência e Tecnologia, Ilum / CNPEM · média 9,21"],
+        ["Stack", "Python, Pandas, Scikit-learn, XGBoost, PyTorch, Statsmodels, Lifelines, SQL, Git, Linux"],
+        ["Idiomas", "Português, inglês fluente (TOEFL iBT 105), francês avançado"],
       ],
     },
 
@@ -200,7 +206,7 @@ window.PORTFOLIO = {
       aria: "Regressão por Processo Gaussiano: a linha é a previsão e a faixa sombreada mostra a incerteza. Clique para adicionar observações.",
       principios: [
         ["Estruturo antes de calcular", "Divido o problema em perguntas que os dados conseguem responder, como nos casos da rede IESE."],
-        ["Quantifico o trade-off", "Precisão, custo e risco entram na mesma conta, como no TCC."],
+        ["Comparo com controle", "Todo modelo enfrenta uma linha de base, um grupo controle e o próprio custo, como no TCC e no artigo da Public Health."],
         ["Termino com uma recomendação", "Uma análise só está pronta quando vira uma decisão que alguém pode aprovar."],
       ],
     },
@@ -208,15 +214,15 @@ window.PORTFOLIO = {
     pesquisa: {
       eyebrow: "Pesquisa atual",
       status: "Em preparação para publicação",
-      titulo: "Machine learning para apoiar decisões clínicas em obesidade",
-      onde: "Mestrado · CSBL, Einstein / INOVA USP",
-      texto: "Uso ciência de dados em grandes bases clínicas e machine learning para apoiar a tomada de decisão no cuidado da obesidade. Os resultados serão compartilhados aqui depois da publicação.",
+      titulo: "Machine learning e análise de sobrevivência em pacientes de UTI",
+      onde: "Mestrado · CSBL, Hospital Israelita Albert Einstein / INOVA USP · orientação Prof. Dr. Helder Nakaya",
+      texto: "Na dissertação, investigo o paradoxo da obesidade em pacientes de terapia intensiva com modelos de sobrevivência, regressão e machine learning na base MIMIC-IV. Qualificação aprovada em agosto de 2026. Os resultados serão compartilhados aqui depois da publicação.",
     },
 
     contato: {
       eyebrow: "Contato",
       titulo: "Vamos conversar?",
-      texto: "Busco oportunidades em analytics, consultoria e inovação em saúde. Se o seu time precisa de alguém que conecte dados, saúde e negócio, vou gostar de conversar.",
+      texto: "Busco uma posição como cientista de dados em machine learning e IA generativa, em São Paulo ou remoto. Se o seu time constrói soluções de IA e precisa de alguém que una rigor técnico, dados de saúde e visão de negócio, vou gostar de conversar.",
     },
 
     grafico: {
@@ -233,13 +239,16 @@ window.PORTFOLIO = {
 
   en: {
     locale: "en-US",
-    descricao: "Sarah Freire: data, healthcare innovation and strategy.",
+    titulo: "Sarah Freire | Data Scientist · Machine Learning, Generative AI and Healthcare Data",
+    descricao: "Sarah Freire is a data scientist working on machine learning, generative AI and LLM evaluation, with a focus on healthcare data. Master's student in Data Science at Einstein / INOVA USP, co-author in Public Health (Elsevier). Python, statistics and predictive modeling.",
+    cargo: "Data Scientist · Machine Learning · Generative AI and LLM Evaluation · Healthcare Data",
     trocar: ["PT", "Ver em português"],
     nav: [["#trago", "What I bring"], ["#casos", "Cases"], ["#projetos", "Projects"], ["#sobre", "About"], ["#contato", "Contact"]],
-    tese: "I turn complex data into clear *decisions*.",
+    tese: "I build and evaluate *AI* that works on real data.",
     lede:
-      "Data scientist and master's student at Einstein and the University of São Paulo. I combine technical " +
-      "rigor, business sense and healthcare knowledge, with results recognized by MIT and the IESE network.",
+      "Data scientist and master's student in Data Science at Hospital Israelita Albert Einstein / INOVA USP. " +
+      "I build machine learning models on real clinical data and LLM applications evaluated against control " +
+      "groups, while keeping the business problem in view.",
     verCasos: "See cases",
     legendaFoto: "São Paulo, Brazil",
     credLabel: "Experience with",
@@ -248,18 +257,31 @@ window.PORTFOLIO = {
       eyebrow: "What I bring",
       titulo: "Four skills that rarely come together",
       itens: [
-        ["Analytical rigor", "Statistics, machine learning and predictive modeling applied to real clinical data, from my thesis to my master's at Einstein.", "GPA 9.21/10 · CAPES scholarship"],
-        ["Business sense", "Market analysis, financial feasibility and go-to-market plans built under tight deadlines and presented to executives.", "Won 3 of 5 corporate challenges (Microsoft, Accenture, Swee)"],
-        ["Healthcare knowledge", "I understand clinical context, data privacy and the patient journey, which speeds up any project in the sector.", "2nd place, MIT-Einstein Datathon · 3rd, MIT Hacking Medicine"],
-        ["Team leadership", "I coordinate people across disciplines and countries through delivery, communicating clearly in Portuguese, English and French.", "iGEM Grand Prize as division lead · Mentor to 8 participants"],
+        ["Rigorous machine learning", "Predictive models, survival analysis and controlled model comparisons in Python, with validation, SHAP and compute cost in the equation.", "Open-source predictive modeling tool at ISARIC (Oxford)"],
+        ["Evaluated generative AI", "LLM applications that follow rules and official data, tested with control groups and reproducibility checks, not just good examples.", "Co-author, Public Health (Elsevier, 2026)"],
+        ["Healthcare data", "Hands-on work with clinical and epidemiological data such as MIMIC-IV, SINAN and SIVEP, with an understanding of clinical context and data privacy.", "2nd, MIT-Einstein Datathon · 3rd in GenAI, MIT Hacking Medicine"],
+        ["Bridge to business", "I structure ambiguous problems, reach a recommendation and present it to executives, in Portuguese, English and French.", "Won 3 of 5 corporate challenges (Accenture, Microsoft, Swee)"],
       ],
     },
 
     casos: {
       eyebrow: "Cases",
-      titulo: "Three problems, three ways to create value with data",
+      titulo: "Three problems, three ways to create value with AI and data",
       rotulos: { desafio: "Challenge", fiz: "What I did", resultado: "Result", porque: "What it shows" },
       lista: [
+        {
+          titulo: "How can you trust an LLM to analyze public health data?",
+          meta: ["Paper · Public Health (Elsevier)", "2026"],
+          premio: "Published",
+          desafio: "LLMs can open up Brazil's public health databases, but they may invent fields and vary between runs. Without rules and evaluation, the answer cannot be trusted.",
+          fiz: "As second author, I contributed to the methodology and validation of PEFES, a framework that turns natural language questions into analysis scripts for SINAN and SIVEP, restricting the LLM to the official data dictionary. We evaluated Claude and Gemini on 44 queries, half of them controls.",
+          resultado: "Scope control was correct on 22 of 22 queries, values were identical in 14 of 22, and all 72 session and field pairs were declared.",
+          porque: "I apply generative AI with guardrails and measure whether it works, instead of trusting isolated examples.",
+          visual: "numero",
+          numero: "22/22",
+          numeroTexto: "correct scope control decisions",
+          numeroItens: ["Claude and Gemini", "SINAN and SIVEP", "Open source at csbl-br/pefes"],
+        },
         {
           titulo: "What does one point of accuracy cost?",
           meta: ["Bachelor's thesis · Ilum School of Science", "2024"],
@@ -270,19 +292,6 @@ window.PORTFOLIO = {
           porque: "I weigh costs and benefits with data instead of defaulting to the most sophisticated option.",
           link: "See code and analysis",
           visual: "grafico",
-        },
-        {
-          titulo: "Health data that can be shared without exposing patients",
-          meta: ["MIT-Einstein Datathon in Healthcare", "Sep 2025"],
-          premio: "2nd place",
-          desafio: "Public health data is essential for research and management, but sharing it without protection puts patients at risk.",
-          fiz: "As a team, we built a digital solution for securing and anonymizing this data, presented to judges from MIT and Hospital Israelita Albert Einstein.",
-          resultado: "2nd place among the datathon teams.",
-          porque: "I can turn a privacy problem into a product proposal, a core skill in healthcare innovation.",
-          visual: "numero",
-          numero: "2nd",
-          numeroTexto: "place at the MIT-Einstein Datathon",
-          numeroItens: ["Data security and anonymization", "Digital solution built as a team", "São Paulo · 2025"],
         },
         {
           titulo: "Recommendations for real companies, on a short deadline",
@@ -303,10 +312,10 @@ window.PORTFOLIO = {
     outros: {
       titulo: "Other highlights",
       itens: [
-        ["3rd place in generative AI", "MIT Hacking Medicine, with a solution for liver disease (MASH)"],
-        ["iGEM Design League Grand Prize", "As Human Practices lead for the CNPEM team"],
-        ["Research in Barcelona", "Machine learning to detect heavy metals in water, at ICN2"],
-        ["Network of 164+ members", "Created an opportunity channel for Ilum students and alumni"],
+        ["Awarded in MIT-linked healthcare competitions", "2nd place at the MIT-Einstein Datathon (data anonymization, 2025) and 3rd in the GenAI track at MIT Hacking Medicine (2025)"],
+        ["iGEM Design League Grand Prize", "As Human Practices lead for the CNPEM team, 2023"],
+        ["Research in Barcelona", "Machine learning to detect heavy metals in water, at ICN2, 2024"],
+        ["Network of 200+ students", "Created an opportunity channel for Ilum students and alumni"],
       ],
     },
 
@@ -320,19 +329,22 @@ window.PORTFOLIO = {
     sobre: {
       eyebrow: "About",
       texto: [
-        "I started in science: medals in math and astronomy olympiads, a bachelor's in Science and Technology " +
-          "at Ilum (CNPEM) and now a master's in Health Sciences at Einstein, where I use machine learning to " +
-          "support clinical decisions in obesity care.",
-        "Along the way, I learned that a good model only has impact when it becomes a decision. That is why I " +
-          "joined business case competitions in the IESE network, datathons with MIT and Einstein, and a data " +
-          "science internship in an international clinical research project.",
-        "Now I want to bring this combination to strategic projects, especially in healthcare.",
+        "I am a data scientist and have worked with machine learning since 2022, from neural networks built " +
+          "from scratch to predictive models on real clinical data and LLM applications. I am finishing a " +
+          "master's in Data Science at Einstein / INOVA USP, applying survival analysis and machine learning to ICU data.",
+        "Three things define my work. I evaluate generative AI with rules and control groups, as in the paper " +
+          "published in Public Health. I write code for teams, as at ISARIC (University of Oxford), where I " +
+          "co-developed an open-source Python tool with code review and documentation. And I connect analysis " +
+          "to business, as in the corporate challenges my team won in the IESE network.",
+        "Now I want to bring this combination to a company applying AI at scale, building solutions with " +
+          "rigor and real-world impact, especially in healthcare.",
       ],
       fatos: [
-        ["Now", "Master's in Health Sciences, Einstein / INOVA USP · CAPES scholar"],
-        ["Internship", "Data science in international clinical research, ISARIC (Oxford / PUC-Rio)"],
-        ["Education", "B.Sc. Science and Technology, Ilum / CNPEM"],
-        ["Languages", "Portuguese, English (C1, TOEFL 105), French"],
+        ["Now", "Master's in Health Sciences (Data Science), Einstein / INOVA USP · CAPES scholar · expected Dec 2026"],
+        ["Experience", "Data Science Intern, ISARIC (University of Oxford / PUC-Rio), 2025 to 2026"],
+        ["Education", "B.Sc. Science and Technology, Ilum / CNPEM · GPA 9.21/10"],
+        ["Stack", "Python, Pandas, Scikit-learn, XGBoost, PyTorch, Statsmodels, Lifelines, SQL, Git, Linux"],
+        ["Languages", "Portuguese (native), English (fluent, TOEFL iBT 105), French (advanced)"],
       ],
     },
 
@@ -345,7 +357,7 @@ window.PORTFOLIO = {
       aria: "Gaussian Process regression: the line is the prediction and the shaded band shows uncertainty. Click to add observations.",
       principios: [
         ["Structure before calculating", "I break the problem into questions data can answer, as in the IESE case competitions."],
-        ["Quantify the trade-off", "Accuracy, cost and risk go into the same equation, as in my thesis."],
+        ["Compare against a control", "Every model faces a baseline, a control group and its own cost, as in my thesis and the Public Health paper."],
         ["End with a recommendation", "An analysis is finished only when it becomes a decision someone can approve."],
       ],
     },
@@ -353,15 +365,15 @@ window.PORTFOLIO = {
     pesquisa: {
       eyebrow: "Current research",
       status: "Manuscript in preparation",
-      titulo: "Machine learning to support clinical decisions in obesity",
-      onde: "Master's · CSBL, Einstein / INOVA USP",
-      texto: "I apply data science to large clinical datasets and machine learning to support decision-making in obesity care. Results will be shared here after publication.",
+      titulo: "Machine learning and survival analysis in ICU patients",
+      onde: "Master's · CSBL, Hospital Israelita Albert Einstein / INOVA USP · advisor Prof. Helder Nakaya",
+      texto: "My dissertation investigates the obesity paradox in intensive care patients using survival models, regression and machine learning on the MIMIC-IV database. Qualifying exam passed in August 2026. Results will be shared here after publication.",
     },
 
     contato: {
       eyebrow: "Contact",
       titulo: "Let's talk.",
-      texto: "I'm looking for opportunities in analytics, consulting and healthcare innovation. If your team needs someone who connects data, healthcare and business, I'd love to talk.",
+      texto: "I'm looking for a data scientist role in machine learning and generative AI, in São Paulo or remote. If your team builds AI solutions and needs someone who combines technical rigor, healthcare data and business sense, I'd love to talk.",
     },
 
     grafico: {
