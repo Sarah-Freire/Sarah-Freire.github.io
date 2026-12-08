@@ -1,0 +1,58 @@
+# Sarah Freire
+
+> Cientista de Dados | Machine Learning · IA Generativa e Avaliação de LLMs · Dados de Saúde · Python.
+> Data Scientist | Machine Learning · Generative AI and LLM Evaluation · Healthcare Data · Python.
+> São Paulo, SP, Brasil. Aberta a vagas em São Paulo ou remotas.
+
+Nome completo: Sarah Peixoto Rodrigues Freire.
+Site: https://sarah-freire.github.io/ (inglês: https://sarah-freire.github.io/#en)
+LinkedIn: https://www.linkedin.com/in/sarah-freiree/
+GitHub: https://github.com/Sarah-Freire
+
+## Resumo
+
+Cientista de dados e mestranda em Ciência de Dados no Hospital Israelita Albert Einstein / INOVA USP (conclusão prevista em dezembro de 2026). Trabalha com machine learning desde 2022, de redes neurais implementadas do zero a modelos preditivos com dados clínicos reais e aplicações com LLMs avaliadas com grupo controle.
+
+## Experiência
+
+- Pesquisadora em Ciência de Dados e IA (Mestrado), CSBL, Hospital Israelita Albert Einstein / INOVA USP, 2025 a atual. Análise de sobrevivência, regressão e machine learning em dados de UTI (MIMIC-IV); LLMs com guardrails para dados do SUS (SINAN, SIVEP); pipelines epidemiológicos em Python em servidor remoto Linux.
+- Estagiária em Ciência de Dados, ISARIC (Universidade de Oxford / PUC-Rio), nov/2025 a out/2026, remoto. Co-desenvolveu o RAPID, ferramenta open-source em Python de análise estatística e modelagem preditiva de desfechos clínicos; code review, reestruturação de pacotes, pull requests e documentação em MkDocs.
+- Pesquisadora Visitante, ICN2 (Instituto Catalão de Nanociência e Nanotecnologia), Barcelona, 2024. Machine learning para detecção de metais pesados na água.
+- Desenvolvimento de software em Python com PyQt, CNPEM, 2023.
+
+## Publicações
+
+- Prompt Engineering for Epidemiological Surveillance (framework PEFES). Public Health, Elsevier, vol. 261, 2026, 106534. Segunda autora: metodologia e validação. Código: https://github.com/csbl-br/pefes
+- Laya-Med: Efficient Clinical Decision Support with a Compact Language Model. Pré-print. Segunda autora.
+
+## Projetos
+
+- Desempenho x custo em IA para saúde (TCC): 21 configurações de modelos para doença arterial coronariana, com Scikit-learn, GPyTorch, Pyro, Optuna, SHAP e CodeCarbon. Menção Honrosa no Prêmio Paulo Gontijo (2024). https://github.com/Sarah-Freire/GP-comparative-analysis
+- NLP em literatura científica: abstracts sobre perovskitas com spaCy e NLTK. https://github.com/Sarah-Freire/NLP_perovskites
+- Redes neurais e algoritmos genéticos implementados do zero em Python.
+
+## Formação
+
+- Mestrado em Ciências da Saúde (Ciência de Dados), Hospital Israelita Albert Einstein / INOVA USP, 2025 a 2026, bolsista CAPES.
+- Bacharelado em Ciência e Tecnologia, Ilum Escola de Ciência / CNPEM, 2022 a 2025, média 9,21/10.
+
+## Competências
+
+- Programação e dados: Python (Pandas, NumPy), SQL, APIs REST e JSON, web scraping, Git e GitHub, Linux, SSH.
+- Machine learning: Scikit-learn, XGBoost, LightGBM, Random Forest, PyTorch, GPyTorch, Pyro, Optuna; classificação, regressão, clustering, PCA, redes neurais.
+- Estatística: regressão linear e logística, análise de sobrevivência, testes de hipótese; Statsmodels, Lifelines, SciPy.
+- Avaliação de modelos: grupos controle, validação, AUC, F1, C-index, calibração, SHAP, reprodutibilidade, custo computacional.
+- NLP e IA generativa: spaCy, NLTK, Transformers, LLMs, engenharia de prompts, avaliação de respostas e alucinações, LLM as a Judge, MCP.
+- Visualização: Matplotlib, Seaborn, Plotly.
+
+## Prêmios
+
+- 2º lugar, V MIT-Einstein Datathon in Healthcare (2025).
+- 3º lugar na trilha GenAI, MIT Hacking Medicine São Paulo (2025).
+- Equipe vencedora de 3 de 5 desafios corporativos (Accenture, Microsoft, Swee), Summer Business School, AESE Business School, rede IESE (2026).
+- Menção Honrosa, Prêmio Paulo Gontijo (2024).
+- Grand Prize e Best Human Practices, iGEM Design League, time do CNPEM (2023).
+
+## Idiomas
+
+Português (nativo), inglês (fluente, TOEFL iBT 105), francês (avançado).

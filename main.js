@@ -18,6 +18,7 @@
   function render() {
     T = D[lang];
     document.documentElement.lang = T.locale;
+    document.title = T.titulo;
     document.querySelector('meta[name="description"]')?.setAttribute("content", T.descricao);
     document.querySelectorAll("[data-t]").forEach((el) => { el.textContent = get(T, el.dataset.t) || ""; });
 
@@ -30,6 +31,7 @@
 
     // Topo
     $("#nome").textContent = C.nome;
+    $("#cargo").textContent = T.cargo;
     $("#tese").innerHTML = mark(T.tese);
     $("#foto").innerHTML =
       (C.foto ? `<img src="${esc(C.foto)}" alt="${esc(C.nome)}">` : `<div class="ph" aria-hidden="true">SF</div>`) +

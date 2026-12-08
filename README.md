@@ -11,6 +11,8 @@ Site estático (HTML, CSS e JavaScript puro), sem etapa de build. Funciona diret
 | `foto-sarah.jpg` | Foto do topo |
 | `style.css` | Visual: cores (claro e escuro automáticos), tipografia e layout responsivo |
 | `main.js` | Monta as seções a partir de `data.js`, troca o idioma (botão PT/EN ou link com `#en`), desenha o gráfico do TCC e o Processo Gaussiano interativo |
+| `llms.txt` | Perfil profissional em texto simples, para recrutadores e sistemas de IA que não executam JavaScript. Atualize junto com `data.js` |
+| `robots.txt` e `sitemap.xml` | Indicam aos buscadores o que indexar |
 
 ## Como publicar no GitHub Pages
 
@@ -24,6 +26,7 @@ Site estático (HTML, CSS e JavaScript puro), sem etapa de build. Funciona diret
 - Textos: altere o mesmo trecho em `pt` e em `en` dentro de `data.js`.
 - Link direto para a versão em inglês: `https://sarah-freire.github.io/#en`.
 - Projetos não publicados: descreva só problema, papel e métodos gerais.
+- Título e descrição da página ficam em `titulo` e `descricao` (pt e en) em `data.js`; os dados estruturados (schema.org `Person`) ficam no `<head>` do `index.html`.
 
 ## Para rodar localmente
 
